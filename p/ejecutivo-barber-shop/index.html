@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta web · Ejecutivo Barber Shop</title>
+<meta name="description" content="Propuesta de página con reservas por WhatsApp para Ejecutivo Barber Shop, Ibarra. Preparada por Jostin Quilca.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ejecutivo Barber Shop · Propuesta de página con reservas">
+<meta property="og:description" content="Así se vería su página: sus clientes reservan turno por WhatsApp y no esperan en el local.">
+<meta property="og:image" content="https://jostinquilca.github.io/og/ejecutivo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_EC">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{--bg:#0c111b;--panel:#131a27;--line:#243044;--text:#eef2f8;--muted:#9aa6b8;--gold:#d8b56a;--gold-ink:#1b1406;--r:12px}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+  .serif{font-family:Georgia,"Times New Roman",serif}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+  .demo-bar{background:var(--gold);color:var(--gold-ink);text-align:center;font-size:.85rem;font-weight:600;padding:8px 12px}
+  .demo-bar a{color:inherit}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:12px}
+  .logo{line-height:1}
+  .logo b{display:block;font-family:Georgia,serif;font-size:1.45rem;letter-spacing:.12em}
+  .logo small{display:block;font-size:.68rem;letter-spacing:.42em;color:var(--gold);margin-top:4px}
+  .btn{display:inline-block;background:var(--gold);color:var(--gold-ink);font-weight:700;font-size:1rem;text-decoration:none;padding:13px 24px;border-radius:999px;border:0;cursor:pointer}
+  .btn:hover{filter:brightness(1.08)}
+  .btn.ghost{background:transparent;color:var(--text);border:1px solid #3a4860}
+  .hero{position:relative;padding:64px 0 86px;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+     radial-gradient(640px 320px at 82% 18%,rgba(216,181,106,.22),transparent 60%),
+     repeating-linear-gradient(135deg,transparent 0 22px,rgba(255,255,255,.02) 22px 44px);z-index:-1}
+  .stars{display:inline-flex;align-items:center;gap:8px;background:rgba(216,181,106,.12);border:1px solid rgba(216,181,106,.35);color:var(--gold);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.92rem;margin-bottom:18px;text-decoration:none}
+  .hero h1{font-family:Georgia,serif;font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.05;margin:0 0 16px;max-width:660px}
+  .hero p{font-size:1.15rem;color:var(--muted);max-width:540px;margin:0 0 28px}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;font-size:.95rem;color:var(--muted)}
+  .facts b{color:var(--gold)}
+  section{padding:60px 0;border-top:1px solid var(--line)}
+  h2{font-family:Georgia,serif;font-size:clamp(1.6rem,3.5vw,2.3rem);margin:0 0 8px}
+  .sub{color:var(--muted);margin:0 0 28px}
+  .why{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .why div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+  .why b{display:block;font-size:1.05rem;margin-bottom:4px}
+  .why span{color:var(--muted);font-size:.93rem}
+  .menu{display:grid;gap:4px 40px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .item{display:flex;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px dashed var(--line)}
+  .item .name{font-family:Georgia,serif;font-size:1.1rem}
+  .item .desc{display:block;font-size:.88rem;color:var(--muted)}
+  .item .dots{flex:1}
+  .item .price{color:var(--gold);font-weight:700;font-size:1.15rem}
+  .gallery{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+  .ph{aspect-ratio:4/5;border-radius:var(--r);display:flex;align-items:flex-end;padding:14px;font-weight:600;font-size:.9rem;color:#fff}
+  .review{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px}
+  .review .big{font-family:Georgia,serif;font-size:3.4rem;line-height:1;color:var(--gold)}
+  .review .st{color:var(--gold);font-size:1.3rem;letter-spacing:2px}
+  form{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px;display:grid;gap:16px;grid-template-columns:1fr 1fr}
+  label{font-weight:600;font-size:.85rem;color:var(--muted);display:flex;flex-direction:column;gap:6px}
+  input,select{font:inherit;font-size:1rem;padding:12px;border-radius:10px;border:1px solid #33415a;background:#0a0f18;color:var(--text)}
+  input:focus,select:focus{outline:2px solid var(--gold);border-color:transparent}
+  .full{grid-column:1/-1}
+  .slots{display:flex;flex-wrap:wrap;gap:8px}
+  .slot{font:inherit;font-weight:600;font-size:.9rem;padding:9px 14px;border-radius:999px;border:1px solid #3a4860;background:transparent;color:var(--text);cursor:pointer}
+  .slot[aria-pressed="true"]{background:var(--gold);color:var(--gold-ink);border-color:var(--gold)}
+  .slot:disabled{opacity:.32;cursor:not-allowed;text-decoration:line-through}
+  .summary{font-size:.95rem;color:var(--muted)}
+  .summary b{color:var(--text)}
+  .err{color:#ff8a7a;font-weight:600;font-size:.9rem;min-height:1.2em}
+  .info{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .info .box{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+  .info h3{font-family:Georgia,serif;margin:0 0 10px;color:var(--gold)}
+  .info table{width:100%;border-collapse:collapse;color:var(--muted)}
+  .info td{padding:4px 0}
+  .info td:last-child{text-align:right;color:var(--text)}
+  footer{padding:30px 0 90px;text-align:center;font-size:.85rem;color:var(--muted)}
+  footer a{color:var(--gold)}
+  .wa-float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.5);z-index:9}
+  @media (max-width:640px){form{grid-template-columns:1fr} .hero{padding:40px 0 60px}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Propuesta preparada por <a href="../../">Jostin Quilca</a> para Ejecutivo Barber Shop. No es la página oficial: es una muestra de cómo se vería. Los precios son de referencia.</div>
+
+<div class="wrap">
+  <nav>
+    <div class="logo"><b>EJECUTIVO</b><small>BARBER SHOP</small></div>
+    <a class="btn ghost" href="#reservar" style="padding:9px 18px;font-size:.9rem">Reservar turno</a>
+  </nav>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <a class="stars" id="starsTop" target="_blank" rel="noopener">★ 4.9 en Google · 729 opiniones</a>
+    <h1>Llega a tu hora y siéntate directo en la silla.</h1>
+    <p>Reserva tu turno desde el celular en 20 segundos. Elige el servicio y la hora, y te confirmamos por WhatsApp. Sin hacer fila.</p>
+    <div class="ctas">
+      <a class="btn" href="#reservar">Reservar mi turno</a>
+      <a class="btn ghost" href="#servicios">Ver servicios</a>
+    </div>
+    <div class="facts">
+      <div><b>Abierto todos los días</b></div>
+      <div><b>Lun a Sáb</b> · 8:30 a 20:00</div>
+      <div><b>Domingo</b> · 10:00 a 20:00</div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Por qué reservar</h2>
+    <p class="sub">Tu tiempo vale. Por eso trabajamos con turnos.</p>
+    <div class="why">
+      <div><b>⏱️ Cero espera</b><span>Llegas a tu hora y te atendemos. Sin turnos en papel ni filas.</span></div>
+      <div><b>✂️ Tu barbero de confianza</b><span>Si tienes un barbero favorito, lo eliges al reservar.</span></div>
+      <div><b>📲 Confirmación por WhatsApp</b><span>Te respondemos al momento con tu turno confirmado.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+    <h2>Servicios</h2>
+    <p class="sub">Precios de referencia.</p>
+    <div class="menu" id="menu"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Nuestros trabajos</h2>
+    <p class="sub">Aquí van las fotos reales de sus cortes, tomadas de su Instagram o de su ficha de Google.</p>
+    <div class="gallery">
+      <div class="ph" style="background:linear-gradient(160deg,#1c2738,#0a0f18)">Fade</div>
+      <div class="ph" style="background:linear-gradient(160deg,#2a3346,#5b4a26)">Corte ejecutivo</div>
+      <div class="ph" style="background:linear-gradient(160deg,#141c2a,#3a4a66)">Barba</div>
+      <div class="ph" style="background:linear-gradient(160deg,#5b4a26,#121a28)">Diseños</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="review">
+      <div>
+        <div class="big">4.9</div>
+        <div class="st">★★★★★</div>
+        <div style="color:var(--muted)">729 opiniones en Google</div>
+      </div>
+      <div style="max-width:460px;color:var(--muted)">Cientos de clientes de Ibarra ya nos califican con 5 estrellas. Lee lo que dicen de nosotros.</div>
+      <a class="btn ghost" id="starsBox" target="_blank" rel="noopener">Ver opiniones en Google</a>
+    </div>
+  </div>
+</section>
+
+<section id="reservar">
+  <div class="wrap">
+    <h2>Reserva tu turno</h2>
+    <p class="sub">Llenas esto y se abre WhatsApp con tu reserva escrita. Solo le das a enviar.</p>
+    <form id="form" novalidate>
+      <label>Servicio
+        <select id="servicio"></select>
+      </label>
+      <label>Barbero
+        <select id="barbero">
+          <option value="Cualquiera">El primero que esté libre</option>
+          <option value="Favorito">Tengo un barbero de confianza</option>
+        </select>
+      </label>
+      <label id="favBox" class="full" style="display:none">¿Con quién te quieres atender?
+        <input type="text" id="favorito" placeholder="Nombre de tu barbero">
+      </label>
+      <label>Día
+        <input type="date" id="dia">
+      </label>
+      <label>Tu nombre
+        <input type="text" id="nombre" placeholder="Ej.: Carlos" autocomplete="given-name">
+      </label>
+      <div class="full">
+        <label style="margin-bottom:8px">Hora</label>
+        <div class="slots" id="slots"></div>
+      </div>
+      <div class="full summary" id="summary">Elige servicio, día y hora.</div>
+      <div class="full err" id="err" role="alert"></div>
+      <div class="full"><button class="btn" type="submit">Reservar por WhatsApp</button></div>
+    </form>
+  </div>
+</section>
+
+<section>
+  <div class="wrap info">
+    <div class="box">
+      <h3>Horario</h3>
+      <table>
+        <tr><td>Lunes a sábado</td><td>8:30 – 20:00</td></tr>
+        <tr><td>Domingo</td><td>10:00 – 20:00</td></tr>
+      </table>
+    </div>
+    <div class="box">
+      <h3>Dónde estamos</h3>
+      <p style="color:var(--muted);margin:0 0 14px">Av. Teodoro Gómez de la Torre, Ibarra.</p>
+      <a class="btn ghost" id="mapa" style="padding:9px 18px;font-size:.9rem" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+  </div>
+</section>
+
+<footer>Propuesta de página para Ejecutivo Barber Shop · Hecha por <a href="../../">Jostin Quilca</a>, desarrollo web en Ibarra</footer>
+
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+// ====== Datos del negocio ======
+const NEGOCIO = {
+  nombre: "Ejecutivo Barber Shop",
+  whatsapp: "593996387920",   // teléfono público de su ficha de Google
+  mapa: "https://www.google.com/maps/place/Ejecutivo+Barber+Shop/data=!4m7!3m6!1s0x8e2a3d2eb0bf7543:0x4420244c7aa888c1!8m2!3d0.3420815!4d-78.1192574!16s%2Fg%2F11fjbp6x4c!19sChIJQ3W_sC49Ko4RwYioekwkIEQ",
+  servicios: [   // precios de referencia: se reemplazan por los reales
+    { nombre: "Corte de cabello", desc: "Máquina y tijera, acabado con navaja", precio: 5, min: 30 },
+    { nombre: "Fade / degradado", desc: "Low, mid o high fade", precio: 6, min: 40 },
+    { nombre: "Corte ejecutivo", desc: "Clásico, con lavado y peinado", precio: 7, min: 40 },
+    { nombre: "Barba", desc: "Perfilado con navaja y toalla caliente", precio: 4, min: 20 },
+    { nombre: "Corte + barba", desc: "El combo completo", precio: 9, min: 60 },
+    { nombre: "Corte niño", desc: "Hasta 12 años", precio: 4, min: 25 },
+  ],
+  // Lunes=1 … Sábado=6, Domingo=0. Horas con decimales: 8.5 = 8:30
+  horario: { 0:[10,20], 1:[8.5,20], 2:[8.5,20], 3:[8.5,20], 4:[8.5,20], 5:[8.5,20], 6:[8.5,20] },
+};
+// ===============================
+
+const $ = id => document.getElementById(id);
+const wa = text => "https://wa.me/" + NEGOCIO.whatsapp + "?text=" + encodeURIComponent(text);
+
+$("menu").innerHTML = NEGOCIO.servicios.map(s =>
+  `<div class="item"><div><span class="name">${s.nombre}</span><span class="desc">${s.desc} · ${s.min} min</span></div><span class="dots"></span><span class="price">$${s.precio}</span></div>`).join("");
+$("servicio").innerHTML = NEGOCIO.servicios.map((s,i) => `<option value="${i}">${s.nombre} · $${s.precio}</option>`).join("");
+$("waFloat").href = wa(`Hola ${NEGOCIO.nombre}, quiero información.`);
+["starsTop","starsBox","mapa"].forEach(id => $(id).href = NEGOCIO.mapa);
+
+const pad = n => String(n).padStart(2,"0");
+const ymd = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const etiqueta = t => `${Math.floor(t)}:${t%1 ? "30" : "00"}`;
+const hoy = new Date();
+$("dia").min = ymd(hoy);
+let d = new Date(hoy);
+const horaActual = hoy.getHours() + hoy.getMinutes()/60;
+const sinHorasHoy = h => !h || (h[1] - 0.5) <= horaActual;
+if (sinHorasHoy(NEGOCIO.horario[d.getDay()])) d.setDate(d.getDate()+1);
+for (let i=0;i<7 && !NEGOCIO.horario[d.getDay()];i++) d.setDate(d.getDate()+1);
+$("dia").value = ymd(d);
+
+let hora = null;
+function barberoTexto(){
+  if ($("barbero").value === "Favorito") return $("favorito").value.trim() || "mi barbero de confianza";
+  return "el primero que esté libre";
+}
+function pintarHoras(){
+  hora = null;
+  if (!$("dia").value) { $("slots").innerHTML = `<span class="summary">Elige un día.</span>`; resumen(); return; }
+  const [y,m,dd] = $("dia").value.split("-").map(Number);
+  const fecha = new Date(y, m-1, dd);
+  const h = NEGOCIO.horario[fecha.getDay()];
+  if (!h){ $("slots").innerHTML = `<span class="summary">Ese día está cerrado. Elige otro.</span>`; resumen(); return; }
+  const esHoy = ymd(fecha) === ymd(new Date());
+  const ahora = new Date().getHours() + new Date().getMinutes()/60;
+  let html = "";
+  for (let t=h[0]; t<h[1]; t+=0.5){
+    html += `<button type="button" class="slot" data-h="${etiqueta(t)}" aria-pressed="false" ${esHoy && t <= ahora ? "disabled" : ""}>${etiqueta(t)}</button>`;
+  }
+  $("slots").innerHTML = html;
+  resumen();
+}
+$("slots").addEventListener("click", e => {
+  const b = e.target.closest(".slot"); if (!b || b.disabled) return;
+  $("slots").querySelectorAll(".slot").forEach(x => x.setAttribute("aria-pressed","false"));
+  b.setAttribute("aria-pressed","true"); hora = b.dataset.h; resumen();
+});
+function textoFecha(){
+  const [y,m,dd] = $("dia").value.split("-").map(Number);
+  return new Date(y,m-1,dd).toLocaleDateString("es-EC",{weekday:"long",day:"numeric",month:"long"});
+}
+function resumen(){
+  const s = NEGOCIO.servicios[$("servicio").value];
+  $("summary").innerHTML = hora
+    ? `Tu reserva: <b>${s.nombre}</b> ($${s.precio}) con <b>${barberoTexto()}</b>, el <b>${textoFecha()}</b> a las <b>${hora}</b>.`
+    : "Elige servicio, día y hora.";
+  $("err").textContent = "";
+}
+$("barbero").addEventListener("change", () => {
+  $("favBox").style.display = $("barbero").value === "Favorito" ? "" : "none";
+  resumen();
+});
+["servicio"].forEach(id => $(id).addEventListener("change", resumen));
+$("favorito").addEventListener("input", resumen);
+$("dia").addEventListener("change", pintarHoras);
+$("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const nombre = $("nombre").value.trim();
+  if (!hora) { $("err").textContent = "Elige una hora."; return; }
+  if (!nombre) { $("err").textContent = "Escribe tu nombre."; $("nombre").focus(); return; }
+  $("err").textContent = "";
+  const s = NEGOCIO.servicios[$("servicio").value];
+  const msg = `Hola ${NEGOCIO.nombre}, soy ${nombre}. Quiero reservar un turno:\n`+
+    `• Servicio: ${s.nombre}\n• Barbero: ${barberoTexto()}\n`+
+    `• Día: ${textoFecha()}\n• Hora: ${hora}\n¿Me confirman?`;
+  window.open(wa(msg), "_blank", "noopener");
+});
+pintarHoras();
+</script>
+</body>
+</html>
