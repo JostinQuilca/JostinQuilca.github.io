@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jostin Quilca · Páginas web para negocios en Ibarra</title>
+<meta name="description" content="Páginas web y sistemas para negocios de Ibarra y todo Ecuador. Te muestro una demo gratis antes de que pagues nada.">
+<style>
+  :root{
+    --bg:#0f1115; --panel:#171a21; --line:#262a33; --text:#eef0f4; --muted:#a3a9b6;
+    --accent:#3ddc97; --accent-ink:#06261a; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  nav{position:sticky;top:0;z-index:5;background:rgba(15,17,21,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .logo{font-weight:800;letter-spacing:-.02em;text-decoration:none}
+  .logo span{color:var(--accent)}
+  .navlinks{display:flex;gap:22px;font-size:.95rem;color:var(--muted)}
+  .navlinks a{text-decoration:none}
+  .navlinks a:hover{color:var(--text)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none;padding:12px 20px;border-radius:999px;border:0;cursor:pointer;font-size:1rem}
+  .btn:hover{filter:brightness(1.08)}
+  .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+  .btn.sm{padding:8px 14px;font-size:.9rem}
+  header{padding:84px 0 64px}
+  .tag{display:inline-block;color:var(--accent);font-weight:600;font-size:.9rem;margin-bottom:14px}
+  h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;letter-spacing:-.03em;margin:0 0 18px;max-width:780px}
+  .lead{font-size:1.15rem;color:var(--muted);max-width:640px;margin:0 0 30px}
+  .ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .proof{display:flex;flex-wrap:wrap;gap:28px;margin-top:44px;color:var(--muted);font-size:.95rem}
+  .proof b{color:var(--text);display:block;font-size:1.3rem}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:-.02em;margin:0 0 10px}
+  .sub{color:var(--muted);margin:0 0 34px;max-width:640px}
+  .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column}
+  .card h3{margin:0 0 6px;font-size:1.15rem}
+  .card p{color:var(--muted);margin:0 0 14px}
+  .card ul{margin:0 0 18px;padding-left:18px;color:var(--muted)}
+  .card li{margin-bottom:4px}
+  .price{font-size:1.6rem;font-weight:800;margin-top:auto}
+  .price small{font-size:.9rem;font-weight:500;color:var(--muted)}
+  .card.featured{border-color:var(--accent);position:relative}
+  .badge{position:absolute;top:-12px;left:24px;background:var(--accent);color:var(--accent-ink);font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px}
+  .project .thumb{height:150px;border-radius:10px;margin-bottom:16px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.05rem;color:#fff;text-align:center;padding:10px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+  .chip{font-size:.78rem;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--muted)}
+  .steps{counter-reset:s;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .step::before{counter-increment:s;content:counter(s);display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;align-items:center;justify-content:center;margin-bottom:12px}
+  .step h3{margin:0 0 6px;font-size:1.05rem}
+  .step p{margin:0;color:var(--muted)}
+  details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:600}
+  details p{color:var(--muted);margin:10px 0 0}
+  .cta-box{background:linear-gradient(135deg,#123d2c,#171a21);border:1px solid #1f5a41;border-radius:20px;padding:44px 32px;text-align:center}
+  .cta-box p{color:var(--muted);max-width:560px;margin:0 auto 26px}
+  footer{padding:30px 0 50px;color:var(--muted);font-size:.9rem;text-align:center}
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:9;width:56px;height:56px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+  @media (max-width:640px){.navlinks{display:none} header{padding:56px 0 44px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#">Jostin<span>.</span>dev</a>
+    <div class="navlinks">
+      <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#como">Cómo trabajo</a>
+      <a href="#preguntas">Preguntas</a>
+    </div>
+    <a class="btn sm" data-wa="Hola Jostin, vi tu página y quiero una demo gratis para mi negocio." href="#">Escríbeme</a>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="tag">Ingeniero de Software · Ibarra, Ecuador</div>
+    <h1>Tu negocio con una página web que te trae clientes por WhatsApp.</h1>
+    <p class="lead">Hago páginas web para barberías, restaurantes, consultorios y tiendas. Te muestro una <b>demo gratis de tu propia página</b> antes de que pagues nada. Si no te gusta, no pagas.</p>
+    <div class="ctas">
+      <a class="btn" data-wa="Hola Jostin, quiero ver una demo gratis de una página para mi negocio." href="#">Quiero mi demo gratis</a>
+      <a class="btn ghost" href="demo-barberia/">Ver una demo de ejemplo →</a>
+    </div>
+    <div class="proof">
+      <div><b>3 a 7 días</b>para tenerla lista</div>
+      <div><b>$0</b>por ver tu demo</div>
+      <div><b>Título registrado</b>en SENESCYT</div>
+    </div>
+  </div>
+</header>
+
+<section id="servicios">
+  <div class="wrap">
+    <h2>Servicios y precios</h2>
+    <p class="sub">Precios claros, sin sorpresas. Pagas el 50 % al empezar y el resto cuando la página ya está publicada y te gusta.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Página de presentación</h3>
+        <p>Para que te encuentren en Google y te escriban.</p>
+        <ul>
+          <li>Una página con tus servicios, fotos y ubicación</li>
+          <li>Botón directo a tu WhatsApp</li>
+          <li>Se ve bien en el celular</li>
+          <li>Dominio propio (.com o .ec) el primer año</li>
+        </ul>
+        <div class="price">$120 <small>pago único</small></div>
+      </div>
+      <div class="card featured">
+        <span class="badge">El más pedido</span>
+        <h3>Página con reservas o pedidos</h3>
+        <p>Tus clientes eligen servicio, día y hora, y te llega todo listo a WhatsApp.</p>
+        <ul>
+          <li>Todo lo de la página de presentación</li>
+          <li>Formulario de reservas o menú para pedidos</li>
+          <li>Galería de tus trabajos o platos</li>
+          <li>Ficha de Google Maps revisada</li>
+        </ul>
+        <div class="price">$220 <small>pago único</small></div>
+      </div>
+      <div class="card">
+        <h3>Sistema a medida</h3>
+        <p>Inventario, citas, facturas o reportes para tu negocio.</p>
+        <ul>
+          <li>Panel con usuario y contraseña</li>
+          <li>Base de datos y reportes en PDF o Excel</li>
+          <li>Automatizaciones con IA si te sirven</li>
+        </ul>
+        <div class="price">desde $350 <small>según lo que necesites</small></div>
+      </div>
+    </div>
+    <p class="sub" style="margin-top:22px">Mantenimiento opcional: <b>$15 al mes</b> por cambios de precios, fotos, horarios y hosting.</p>
+  </div>
+</section>
+
+<section id="proyectos">
+  <div class="wrap">
+    <h2>Proyectos que he construido</h2>
+    <p class="sub">Desde páginas sencillas hasta sistemas completos con base de datos y seguridad.</p>
+    <div class="grid">
+      <div class="card project">
+        <div class="thumb" style="background:linear-gradient(135deg,#1a1a1a,#b8860b)">Demo · Barbería</div>
+        <h3>Web con reservas para barbería</h3>
+        <p>Los clientes eligen corte, barbero y hora, y la reserva llega directo a WhatsApp.</p>
+        <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+      </div>
+      <div class="card project">
+        <div class="thumb" style="background:linear-gradient(135deg,#1e3a8a,#3b82f6)">Votación electrónica</div>
+        <h3>Sistema de votación electrónica</h3>
+        <p>Administración de elecciones, candidatos y votantes, con resultados, reportes PDF/Excel y correos.</p>
+        <div class="chips"><span class="chip">C#</span><span class="chip">ASP.NET Core</span><span class="chip">PostgreSQL</span><span class="chip">JWT</span></div>
+      </div>
+      <div class="card project">
+        <div class="thumb" style="background:linear-gradient(135deg,#3b0764,#db2777)">Fábrica de vídeos con IA</div>
+        <h3>Automatización de vídeos con IA</h3>
+        <p>Del tema al vídeo terminado: guion con IA, voz, imágenes, render y subida programada a YouTube.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">IA</span><span class="chip">API YouTube</span></div>
+      </div>
+      <div class="card project">
+        <div class="thumb" style="background:linear-gradient(135deg,#064e3b,#10b981)">Laboratorio de seguridad</div>
+        <h3>Microservicios y pruebas de carga</h3>
+        <p>Tesis: 4 microservicios con 180.000 registros, probados con hasta 250 usuarios a la vez.</p>
+        <div class="chips"><span class="chip">Node.js</span><span class="chip">GraphQL</span><span class="chip">Docker</span><span class="chip">MongoDB</span></div>
+      </div>
+      <div class="card project">
+        <div class="thumb" style="background:linear-gradient(135deg,#0c4a6e,#7c3aed)">Spacemon</div>
+        <h3>Juego móvil original</h3>
+        <p>Juego de rol por turnos para Android con combates, capturas, evolución y guardado.</p>
+        <div class="chips"><span class="chip">React Native</span><span class="chip">Expo</span></div>
+      </div>
+      <div class="card project">
+        <div class="thumb" style="background:linear-gradient(135deg,#7c2d12,#f97316)">Gestión de tickets</div>
+        <h3>Backend de tickets (prácticas)</h3>
+        <p>En AirmaxTelecom (iPlus): API de gestión de tickets de soporte, probada antes de cada entrega.</p>
+        <div class="chips"><span class="chip">Node.js</span><span class="chip">SQL</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <h2>Cómo trabajo</h2>
+    <p class="sub">Sin reuniones eternas ni términos técnicos.</p>
+    <div class="steps">
+      <div class="step"><h3>Me escribes</h3><p>Me cuentas qué vendes y me pasas fotos o tu Instagram.</p></div>
+      <div class="step"><h3>Te muestro tu demo</h3><p>En 1 o 2 días ves tu página funcionando. Gratis.</p></div>
+      <div class="step"><h3>Ajustamos</h3><p>Cambiamos textos, colores y fotos hasta que te guste.</p></div>
+      <div class="step"><h3>La publicamos</h3><p>Con tu dominio y lista para compartir en tus redes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="preguntas">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <p class="sub">Lo que casi todos me preguntan.</p>
+    <details><summary>¿Tengo que pagar para ver la demo?</summary><p>No. La demo es gratis. Solo pagas si decides publicarla.</p></details>
+    <details><summary>¿Necesito saber de computación para cambiar cosas?</summary><p>No. Me escribes por WhatsApp lo que quieres cambiar y yo lo hago. Con el plan de mantenimiento está incluido.</p></details>
+    <details><summary>¿Cuánto cuesta mantenerla publicada?</summary><p>El primer año de dominio está incluido. Después son unos $15 a $25 al año por el dominio; el hosting suele ser gratis para páginas como estas.</p></details>
+    <details><summary>¿Trabajas solo en Ibarra?</summary><p>Vivo en Ibarra, pero trabajo con negocios de todo Ecuador. Todo se hace por WhatsApp y videollamada.</p></details>
+    <details><summary>¿Cómo pago?</summary><p>Transferencia o depósito: 50 % al empezar y 50 % al publicar.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta-box">
+      <h2>¿Vemos cómo quedaría tu negocio?</h2>
+      <p>Escríbeme el nombre de tu negocio y te mando tu demo gratis en 1 o 2 días.</p>
+      <a class="btn" data-wa="Hola Jostin, mi negocio se llama ___ y quiero ver mi demo gratis." href="#">Pedir mi demo por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Jostin Quilca Portilla · Ingeniero de Software (UTN) · Ibarra, Ecuador ·
+  <a href="https://github.com/JostinQuilca" target="_blank" rel="noopener">GitHub</a>
+</footer>
+
+<a class="wa-float" data-wa="Hola Jostin, quiero información sobre una página web." href="#" aria-label="Escribir por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+  // Tu número de WhatsApp, con código de país y sin "+" ni espacios.
+  const WHATSAPP = "593992031359";
+  document.querySelectorAll("[data-wa]").forEach(a => {
+    a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(a.dataset.wa);
+    a.target = "_blank"; a.rel = "noopener";
+  });
+</script>
+</body>
+</html>
