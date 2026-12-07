@@ -105,7 +105,7 @@
 <section>
   <div class="wrap">
     <h2>Nuestros trabajos</h2>
-    <p class="sub">Aquí van las fotos reales de tus cortes (desde tu Instagram o celular).</p>
+    <p class="sub">Algunos de los cortes que hacemos cada semana.</p>
     <div class="gallery">
       <div class="ph" style="background:linear-gradient(160deg,#3a2a14,#0d0d0d)">Fade clásico</div>
       <div class="ph" style="background:linear-gradient(160deg,#2a2a2a,#6b4f22)">Barba perfilada</div>
@@ -163,7 +163,7 @@
     </div>
     <div class="box">
       <h3>Dónde estamos</h3>
-      <p style="color:var(--muted);margin:0 0 14px">Centro de Ibarra, Imbabura (aquí va la dirección exacta).</p>
+      <p style="color:var(--muted);margin:0 0 14px">Calle Bolívar y Pedro Moncayo, centro de Ibarra.</p>
       <a class="btn ghost" style="padding:9px 18px;font-size:.9rem" href="https://www.google.com/maps/search/?api=1&query=Ibarra%2C%20Ecuador" target="_blank" rel="noopener">Abrir en Google Maps</a>
     </div>
   </div>
@@ -214,13 +214,17 @@ const pad = n => String(n).padStart(2,"0");
 const ymd = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 const hoy = new Date();
 $("dia").min = ymd(hoy);
-// Primer día abierto desde hoy
+// Primer día con horas libres desde hoy (si ya cerró hoy, pasa a mañana)
 let d = new Date(hoy);
+const horaActual = hoy.getHours() + hoy.getMinutes()/60;
+const sinHorasHoy = h => !h || (h[1] - 0.5) <= horaActual;
+if (sinHorasHoy(NEGOCIO.horario[d.getDay()])) d.setDate(d.getDate()+1);
 for (let i=0;i<7 && !NEGOCIO.horario[d.getDay()];i++) d.setDate(d.getDate()+1);
 $("dia").value = ymd(d);
 
 let hora = null;
 function pintarHoras(){
+  if (!$("dia").value) { hora = null; $("slots").innerHTML = `<span class="summary">Elige un día.</span>`; resumen(); return; }
   const [y,m,dd] = $("dia").value.split("-").map(Number);
   const fecha = new Date(y, m-1, dd);
   const h = NEGOCIO.horario[fecha.getDay()];

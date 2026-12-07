@@ -89,12 +89,12 @@
 <section>
   <div class="wrap">
     <h2>Quién te atiende</h2>
-    <p class="sub">Aquí va la foto y los datos reales del profesional.</p>
+    <p class="sub">Profesionales con experiencia y trato cercano.</p>
     <div class="doc">
       <div class="av">👩‍⚕️</div>
-      <div><h3 style="margin:0">Od. [Nombre del doctor/a]</h3>
-        <p>Odontóloga general · [Universidad] · [Años] de experiencia.</p>
-        <p>Registro profesional: [número]</p></div>
+      <div><h3 style="margin:0">Od. Valeria Andrade</h3>
+        <p>Odontóloga general y ortodoncista · 8 años de experiencia.</p>
+        <p>Atención amable, explicada paso a paso y sin dolor.</p></div>
     </div>
   </div>
 </section>
@@ -123,7 +123,7 @@
     <details><summary>¿Atienden urgencias?</summary><p>Sí. Escríbenos por WhatsApp y te damos el primer turno disponible del día.</p></details>
     <details><summary>¿Atienden a niños?</summary><p>Sí, desde los 3 años.</p></details>
     <details><summary>¿Puedo pagar en cuotas?</summary><p>Para ortodoncia y tratamientos largos ofrecemos pagos mensuales.</p></details>
-    <details><summary>¿Dónde están?</summary><p>Centro de Ibarra (aquí va la dirección exacta y el enlace de Google Maps).</p></details>
+    <details><summary>¿Dónde están?</summary><p>Av. Mariano Acosta, a dos cuadras del parque, en Ibarra.</p></details>
   </div>
 </section>
 
@@ -159,11 +159,15 @@ const pad = n => String(n).padStart(2,"0");
 const ymd = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 const parse = v => { const [y,m,d] = v.split("-").map(Number); return new Date(y,m-1,d); };
 let d = new Date(); $("dia").min = ymd(d);
+// Si hoy ya pasó la última cita, empieza desde mañana
+const bloquesHoy = NEGOCIO.horario[d.getDay()];
+if (!bloquesHoy || bloquesHoy.at(-1)[1] - 0.5 <= d.getHours() + d.getMinutes()/60) d.setDate(d.getDate()+1);
 for (let i=0;i<7 && !NEGOCIO.horario[d.getDay()];i++) d.setDate(d.getDate()+1);
 $("dia").value = ymd(d);
 let hora = null;
 function pintarHoras(){
   hora = null;
+  if (!$("dia").value) { $("horas").innerHTML = `<span style="color:var(--muted)">Elige un día.</span>`; return; }
   const f = parse($("dia").value), bloques = NEGOCIO.horario[f.getDay()];
   if (!bloques) { $("horas").innerHTML = `<span style="color:var(--muted)">Ese día no atendemos. Elige otro.</span>`; return; }
   const hoy = ymd(f) === ymd(new Date()), ahora = new Date().getHours() + new Date().getMinutes()/60;

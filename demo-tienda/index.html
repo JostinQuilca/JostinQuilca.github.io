@@ -33,7 +33,7 @@
   .p .price{font-weight:800;color:var(--brand)}
   .p .old{color:var(--muted);text-decoration:line-through;font-weight:400;font-size:.88rem;margin-left:6px}
   .sizes{display:flex;gap:5px;flex-wrap:wrap}
-  .sz{min-width:34px;padding:5px 7px;border-radius:8px;border:1px solid var(--line);background:#fff;font-size:.82rem;font-weight:600;cursor:pointer;color:var(--text)}
+  .sz{min-width:40px;min-height:36px;padding:6px 9px;border-radius:8px;border:1px solid var(--line);background:#fff;font-size:.82rem;font-weight:600;cursor:pointer;color:var(--text)}
   .sz[aria-pressed="true"]{background:var(--text);color:#fff;border-color:var(--text)}
   .add{margin-top:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:10px;font-weight:700;cursor:pointer}
   .hint{font-size:.8rem;color:#b91c1c;min-height:1em}
@@ -157,6 +157,7 @@ $("send").addEventListener("click", () => {
   if (!carrito.length) return $("err").textContent = "Agrega al menos un producto.";
   if (!nombre) return $("err").textContent = "Escribe tu nombre.";
   if (!ciudad) return $("err").textContent = "Escribe tu ciudad.";
+  if ($("pago").value.startsWith("Contra entrega") && !/ibarra/i.test(ciudad)) return $("err").textContent = "El pago contra entrega es solo en Ibarra. Elige transferencia o depósito.";
   $("err").textContent = "";
   const lineas = carrito.map(x => { const p = NEGOCIO.productos[x.i]; return `• ${x.q} × ${p.n}${x.t==="Único" ? "" : ` (talla ${x.t})`} — ${money(p.p*x.q)}`; }).join("\n");
   const msg = `Hola ${NEGOCIO.nombre}, soy ${nombre}. Quiero pedir:\n${lineas}\n*Total: ${money(total())}*\nCiudad: ${ciudad}\nPago: ${$("pago").value}\n¿Tienen stock?`;
